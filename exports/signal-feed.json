@@ -1,15 +1,15 @@
 {
   "counts": {
-    "files_in_reports_dir": 162,
-    "framework_reports": 154,
+    "files_in_reports_dir": 163,
+    "framework_reports": 155,
     "mismatched_v2_pairs": 0,
     "non_framework_files_ignored": 8,
     "orphaned_v2": 0,
-    "signals": 88,
+    "signals": 89,
     "skipped_no_machine_block": 66,
     "skipped_post_epoch_missing_block": 0,
     "skipped_unparseable": 0,
-    "v2_signals": 20,
+    "v2_signals": 21,
     "v3_signals": 0
   },
   "encoding": "decimal quantities (prices, scores, percentages, EV) are JSON strings in plain decimal notation; counts, gate numbers, booleans and enums are native",
@@ -19,7 +19,7 @@
     "machine_block": "2026-07-11",
     "report_phase_registry": "report-phase-registry/1"
   },
-  "generated_at": "2026-11-19T20:21:55Z",
+  "generated_at": "2026-11-19T20:33:24Z",
   "generated_by": "tools/export-signals.mjs",
   "ignored_files": [
     {
@@ -28983,6 +28983,647 @@
       },
       "verdict": "BTC adjusted 12/20 (mechanical 12, raw 12, D1=0); gates 3/9, [V] 3. Phase 1A (10%) AUTHORIZED as a resting ladder at 58-61K only; 1B/2/3 locked. 100% dry until a fill prints. Position controls DATA_LIMITED (custody UNEXPLAINED).",
       "view_file": "btc_fallen_knives_20261119_1511.md"
+    },
+    {
+      "asset": "GOLD",
+      "canonical_file": "gold_fallen_knives_20261119_1530.json",
+      "canonical_sha256": "145de3f007a57205f56fbd09058fdef0bcec100a256a82c40d4301cedd465a90",
+      "channel": null,
+      "channel_inference_basis": "Fallen Knives has no channel dimension",
+      "channel_inferred": false,
+      "content_sha256": "145de3f007a57205f56fbd09058fdef0bcec100a256a82c40d4301cedd465a90",
+      "deployment": {
+        "deployed_pct": "0",
+        "dry_pct": "100",
+        "filled_detection": "deployed === true || typeof entry_price === \"number\" || typeof entry === \"number\"",
+        "filled_detection_caveat": "before the entry_price epoch (2026-07-29) no tranche in this corpus carried deployed:true or a numeric entry — 152/152 tranches across 39 reports encode `entry` as prose — so filled_tranche_count is structurally 0 on every pre-epoch signal. It is an artifact of the old schema, not an observation that nothing was filled.",
+        "filled_tranche_count": 0,
+        "throttle_released": false,
+        "tranche_count": 4,
+        "tranches": [
+          {
+            "channel": null,
+            "channel_regime": null,
+            "deployed": false,
+            "discretionary": false,
+            "entry": null,
+            "entry_price": null,
+            "filled": false,
+            "pct": "10",
+            "phase": "1A",
+            "prior_stop": null,
+            "prior_time_stop": null,
+            "stop": null,
+            "time_stop": null
+          },
+          {
+            "channel": null,
+            "channel_regime": null,
+            "deployed": false,
+            "discretionary": false,
+            "entry": null,
+            "entry_price": null,
+            "filled": false,
+            "pct": "15",
+            "phase": "1B",
+            "prior_stop": null,
+            "prior_time_stop": null,
+            "stop": null,
+            "time_stop": null
+          },
+          {
+            "channel": null,
+            "channel_regime": null,
+            "deployed": false,
+            "discretionary": false,
+            "entry": null,
+            "entry_price": null,
+            "filled": false,
+            "pct": "30",
+            "phase": "2",
+            "prior_stop": null,
+            "prior_time_stop": null,
+            "stop": null,
+            "time_stop": null
+          },
+          {
+            "channel": null,
+            "channel_regime": null,
+            "deployed": false,
+            "discretionary": false,
+            "entry": null,
+            "entry_price": null,
+            "filled": false,
+            "pct": "45",
+            "phase": "3",
+            "prior_stop": null,
+            "prior_time_stop": null,
+            "stop": null,
+            "time_stop": null
+          }
+        ]
+      },
+      "ev": {
+        "scenarios": [
+          {
+            "high": "4130",
+            "low": "3900",
+            "mid": "4015",
+            "name": "Rally",
+            "p": "14.000000000000002"
+          },
+          {
+            "high": "3850",
+            "low": "3580",
+            "mid": "3715",
+            "name": "Range",
+            "p": "33"
+          },
+          {
+            "high": "3580",
+            "low": "3380",
+            "mid": "3480",
+            "name": "Retest",
+            "p": "33"
+          },
+          {
+            "high": "3380",
+            "low": "3050",
+            "mid": "3215",
+            "name": "Bear",
+            "p": "20"
+          }
+        ],
+        "stated_ev_usd": "3579.45",
+        "vs_spot_pct": "-2.44"
+      },
+      "evidence": {
+        "central_banks": {
+          "as_of": "2026-09-30",
+          "confidence": "MEDIUM",
+          "rationale": "Q3 2026 official-sector purchases 321t, strongest quarter since Q4 2024; 675t YTD through September.",
+          "source_ids": [
+            "wgc_cb"
+          ],
+          "status": "AVAILABLE",
+          "unit": "tonnes",
+          "value": "321"
+        },
+        "correlation": {
+          "as_of": "2026-11-18",
+          "confidence": "MEDIUM",
+          "rationale": "compute corr: 29 daily log returns over 30 aligned sessions (Oct 8-Nov 18), GLD vs ^GSPC; label mild; no >0.7 surcharge; Phase-2 corr<0.8 condition true.",
+          "source_ids": [
+            "yahoo_series"
+          ],
+          "status": "AVAILABLE",
+          "unit": "Pearson correlation",
+          "value": "0.3518"
+        },
+        "cot": {
+          "as_of": "2026-11-10",
+          "confidence": "HIGH",
+          "rationale": "Managed money 127,406 long / 15,065 short = 112,341 net, +8,727 WoW; net long has fallen from the 144,747 Aug 25 peak by 32,406 over eleven weeks (a grind, never a >=20-30K or >=15% weekly flush). Nov 17 data (covering the Nov 12-18 break) is not yet published.",
+          "source_ids": [
+            "cftc"
+          ],
+          "status": "AVAILABLE",
+          "unit": "managed-money net-long contracts",
+          "value": "112341"
+        },
+        "gld_holdings": {
+          "as_of": "2026-11-18",
+          "confidence": "MEDIUM",
+          "rationale": "1,044.12t (secondary Jin10 print) vs 1,056.27t on Oct 5 (MacroMicro): -12.15t; ETFdb 1-month net flows -US$1.53bn. Issuer page renders client-side and could not be read directly this run.",
+          "source_ids": [
+            "gld_jin10",
+            "gld_macromicro",
+            "etfdb_gld"
+          ],
+          "status": "AVAILABLE",
+          "unit": "tonnes",
+          "value": "1044.12"
+        },
+        "global_etf": {
+          "as_of": "2026-10-31",
+          "confidence": "HIGH",
+          "rationale": "October +US$2.7bn, fourth consecutive monthly inflow, record 4,275t; North America the only outflow region (-US$512mn). November not yet published.",
+          "source_ids": [
+            "wgc_etf"
+          ],
+          "status": "AVAILABLE",
+          "unit": "tonnes",
+          "value": "4275"
+        },
+        "macro": {
+          "as_of": "2026-11-19",
+          "confidence": "HIGH",
+          "rationale": "Hawkish FOMC minutes (Nov 18) pushed December-hike odds to ~95%; 10y 5.085%, 10y real 2.89%; VIX 27.6 (+48% 5d) with SPX -5.4% 5d; DXY firmer; Brent -6.4% 5d.",
+          "source_ids": [
+            "cnbc_yields",
+            "fred",
+            "snapshot",
+            "mitrade"
+          ],
+          "status": "AVAILABLE",
+          "unit": null,
+          "value": "hostile"
+        },
+        "paxg_spot": {
+          "as_of": "2026-11-19T20:13:39Z",
+          "confidence": "HIGH",
+          "rationale": "Median of Binance 3663.73, Kraken 3659.13, Coinbase 3659.22, CoinGecko 3657.88; 0.16% panel spread; 0.27% below XAU.",
+          "source_ids": [
+            "binance",
+            "kraken",
+            "coinbase",
+            "coingecko"
+          ],
+          "status": "AVAILABLE",
+          "unit": "USD/PAXG",
+          "value": "3659.17"
+        },
+        "sentiment": {
+          "as_of": "2026-11-19",
+          "confidence": "NONE",
+          "rationale": "No validated daily gold fear instrument; measured fallback scores 2. GVZ 28.56 (86.7th pct) and PHYS -0.25% discount (72.3rd pct) are disclosed context only and never scored.",
+          "source_ids": [
+            "snapshot"
+          ],
+          "status": "NOT_COVERED",
+          "unit": "index",
+          "value": null
+        },
+        "underlying_spot": {
+          "as_of": "2026-11-19T20:13:52Z",
+          "confidence": "HIGH",
+          "rationale": "Three synchronized live XAU quotes, 0.063% spread.",
+          "source_ids": [
+            "swissquote",
+            "goldapi",
+            "yahoo_gc"
+          ],
+          "status": "AVAILABLE",
+          "unit": "USD/oz",
+          "value": "3668.94"
+        },
+        "valuation": {
+          "as_of": "2026-11-19T20:13:52Z",
+          "confidence": "HIGH",
+          "rationale": "Drawdown 34.32% from the 5586.2 ATH. Low-vol adaptation unavailable: gold RV30 24.45% vs BTC RV30 44.02% = 0.56x as printed (0.67x like-for-like at a common annualization), both above the <=0.5x bar. Standard fallback band >=30% -> 1.",
+          "source_ids": [
+            "snapshot"
+          ],
+          "status": "AVAILABLE",
+          "unit": "percent drawdown from ATH",
+          "value": "34.32"
+        },
+        "volume_flush": {
+          "as_of": "2026-11-19 (in session)",
+          "confidence": "MEDIUM",
+          "rationale": "Latest GC=F session 181,513 contracts vs trailing-90 top-decile bar 215,643 and 30d mean+3sigma 268,700: no flush. Nov 12 (229,442) was top-decile but is a week old and outside the 24h window; Nov 18 prints a value identical to Nov 17 (160,399), a likely vendor duplicate, so it is not credited either way.",
+          "source_ids": [
+            "yahoo_series",
+            "snapshot"
+          ],
+          "status": "AVAILABLE",
+          "unit": "contracts",
+          "value": "181513"
+        },
+        "weekly_rsi": {
+          "as_of": "week starting 2026-11-09 (completed)",
+          "confidence": "HIGH",
+          "rationale": "Wilder RSI-14 from 261 completed Monday-boundary weekly GC=F closes; 37.9 <=40 -> 2. The in-progress week (33.0) is excluded per the in-progress-bar caution; 2.1 points from the 40 edge (not within 2).",
+          "source_ids": [
+            "snapshot"
+          ],
+          "status": "AVAILABLE",
+          "unit": "RSI-14",
+          "value": "37.9"
+        }
+      },
+      "framework": "fallen_knives",
+      "gates": {
+        "active": 8,
+        "na": [
+          5
+        ],
+        "passed": [],
+        "passed_count": 0,
+        "passed_mask": 0
+      },
+      "position": {
+        "asset": "GOLD",
+        "attribution": {
+          "active_tags": [],
+          "open_deals": "2",
+          "phase_eligibility_effect": "Cannot infer a phase or unlock the next tranche from quantity/timing.",
+          "status": "UNTAGGED"
+        },
+        "basis": {
+          "avg_cost_usd": null,
+          "note": "Ledger reports basis.reliable=true, but custody is UNEXPLAINED and the snapshot is EXPIRED, so no cost basis, unrealized PnL or ROI is quoted. Last owner-attested basis (Aug 15) was 4210.50/PAXG — historical reference only.",
+          "reliable": true,
+          "total_cost_usd": null
+        },
+        "custody": {
+          "interpretation": "Live balance 1.3293894 vs fill replay 1.5029894 PAXG (gap 0.1736) with no recorded transfers: a data defect, not a position. No figure is reported in either direction. The Aug-15 owner attestation does not carry forward 96 days.",
+          "ledger_asset": "PAXG",
+          "live_qty": null,
+          "mismatch_qty": "0.1736",
+          "native_ledger_status": "UNEXPLAINED",
+          "reconciliation_method": "NONE",
+          "requested_asset": "GOLD",
+          "status": "UNEXPLAINED",
+          "trade_derived_qty": null,
+          "user_attested_current": false
+        },
+        "dry_powder": null,
+        "futures": [],
+        "pnl": {
+          "fee_assumption_pct": "0.10",
+          "mark_source": "not computed — no position of record",
+          "market_value_usd_at_paxg_median": null,
+          "realized_usd": null,
+          "unrealized_usd_at_paxg_median": null
+        },
+        "quantity": null,
+        "reconciliation": "EXPIRED under Hard Rule 8: generated_at 2026-08-15 (96 days) and holdings_as_of 2026-07-05 (137 days) — the tool's newer EVENT_DRIVEN policy prints FRESH, but CLAUDE.md's 72h band governs and is applied. Custody UNEXPLAINED. Cold start per Hard Rule 4 for every unlock purpose. Prior report's narrated 1.3293894 PAXG / 10,741.58 dry powder rested on an Aug-15 attestation and is NOT carried forward as fact. The Aug-15 venue state also showed five resting PAXG BUY limits (3909/3806/3755/3703/3624); price has since traded through the first four, so up to 0.5169 PAXG (~US$1,949) may have filled without authorization — unknown until the ledger is re-exported. GOLD would be held as PAXG, not bullion.",
+        "status": "EXPIRED"
+      },
+      "position_controls": {
+        "action": {
+          "rationale": "Conditional on the last-attested PAXG long still being held: the prior report's catastrophic PAXG 3800 tier was printed through on Nov 14 (low 3763.57) and closed below on Nov 18 (3736.31). D6 forbids lowering it and no named-zone exception applies, so the control resolves to exit. If the book is already flat, this collapses to NO ACTION.",
+          "status": "DATA_LIMITED",
+          "value": "EXIT_NOW_IF_HELD"
+        },
+        "candidate": {
+          "board": [
+            {
+              "candidate": "Actual venue state",
+              "reason": "Unknown: last order-level snapshot is Aug 15; resting buys may have filled or been cancelled.",
+              "score": null,
+              "veto": true
+            },
+            {
+              "candidate": "Prior catastrophic PAXG 3800 (price-only) -> EXIT NOW at live bid ~3663",
+              "dimensions": {
+                "coherence": "2",
+                "event": "1",
+                "execution": "2",
+                "noise": "2",
+                "thesis": "2"
+              },
+              "reason": "Breached; enforcing the unchanged D6 baseline is the only non-vetoed protective outcome. Execution-native PAXGUSDT.",
+              "score": "9",
+              "veto": false
+            },
+            {
+              "candidate": "Prior compound: two weekly closes below PAXG 3850 AND mechanical <8",
+              "reason": "Not yet fired (week of Nov 9 closed 3887.59; current week closes Nov 22 24:00 UTC), but holding on it after the catastrophic tier broke would be a de facto widening of that tier.",
+              "score": null,
+              "veto": true
+            },
+            {
+              "candidate": "New structural stop below the 3657 14-month low / ~3600",
+              "reason": "Lowers the catastrophic floor without a D6 exception.",
+              "score": null,
+              "veto": true
+            },
+            {
+              "candidate": "2xADR volatility stop ~3503",
+              "reason": "Lowers the catastrophic floor without a D6 exception.",
+              "score": null,
+              "veto": true
+            },
+            {
+              "candidate": "HOLD and wait for PCE (Nov 25)",
+              "reason": "Event-hope is not a control and conflicts with a fired catastrophic tier.",
+              "score": null,
+              "veto": true
+            }
+          ],
+          "data_as_of": "2026-11-19T20:13:52Z",
+          "phrase": "no level is absolutely best; this is the best available control under current evidence.",
+          "primary_action": "EXIT_NOW"
+        },
+        "execution_audit": {
+          "instrument": "PAXGUSDT/PAXGUSD",
+          "orders_changed": false,
+          "ratio_verified": "PAXG median 3659.17 is 0.27% below XAU 3668.94",
+          "stop_zone_coherence_after_cancel": true,
+          "stop_zone_coherence_current": null,
+          "stop_zone_test_after_cancel": "No authorized buy zone is named in this report = N/A/pass",
+          "stop_zone_test_current": "Unknown — if the 3624 resting BUY is still live, 3800 is not strictly below it (FAIL); cancel it first",
+          "trigger_semantics": "Catastrophic is price-only (print-through); compound needs two weekly closes plus mechanical<8; no structural/volatility alternative may replace either.",
+          "underlying_reference": "XAU/USD (Swissquote/gold-api) and GC=F"
+        },
+        "ladder": {
+          "alerts_only": [
+            {
+              "price": "3850-3900",
+              "reason": "Broken shelf; a reclaim is a Rally-band trigger, not a re-entry authorization"
+            }
+          ],
+          "quantity_check": "No trim targets — the controlling action is a full exit of whatever PAXG is held.",
+          "remaining_after_both_paxg": null,
+          "status": "SUPERSEDED_BY_EXIT",
+          "targets": []
+        },
+        "liquidation_zone": {
+          "reason": "No futures or leveraged PAXG position is known.",
+          "status": "NOT_APPLICABLE"
+        },
+        "pnl": {
+          "exit_vs_last_attested_basis_pct_per_unit": "-13.1",
+          "note": "Per-unit only: 3659 vs the Aug-15 attested 4210.50 basis. No USD figure is quoted while custody is UNEXPLAINED and the snapshot is EXPIRED."
+        },
+        "ratchet": {
+          "catastrophic_current": "3800",
+          "catastrophic_prior": "3800",
+          "checkpoint_current": "2026-08-07 expired; not rolled later",
+          "checkpoint_prior": "2026-08-07",
+          "compound_floor_current": "3850",
+          "compound_floor_prior": "3850",
+          "migration": "None",
+          "score_line_current": "8",
+          "score_line_prior": "8",
+          "status": "PASS"
+        },
+        "required": true,
+        "risk": {
+          "current_paxg_weight_pct": null,
+          "event_risk": "PCE Nov 25 08:30 ET; Thanksgiving closure Nov 26 with PAXG trading 24/7 through it; NFP Dec 4; FOMC Dec 9.",
+          "gap_risk": "PAXG trades through the US holiday while COMEX is shut — thin liquidity can gap a stop-limit.",
+          "issuer_custody_risk": "PAXG is a tokenized allocated-gold claim, not physical bullion in the user's possession.",
+          "weight_if_all_buys_fill_pct_before_market_move": null
+        },
+        "selection": {
+          "catastrophic": "PAXG 3800 unchanged (D6). It has fired.",
+          "certainty": "best-available-not-absolute",
+          "compound": "3850 x2 weekly closes + mechanical<8 remains the recorded compound tier; moot once exited.",
+          "immediate": "1) Re-export the ledger and confirm PAXG quantity + which of the five Aug-15 BUY limits filled. 2) Cancel any remaining BUY limit (3624). 3) If PAXG is held, exit it at the live executable bid.",
+          "orders_changed": false,
+          "primary": "EXIT NOW if held; NO ADD"
+        },
+        "status": "DATA_LIMITED",
+        "venue_order": {
+          "current_buy_orders": [],
+          "current_protective_sell": null,
+          "locked_notional_usd": null,
+          "orders_changed": false,
+          "recommended_sequence": [
+            "Re-export position snapshot",
+            "Cancel any surviving BUY limit",
+            "Sell held PAXG at live bid",
+            "Confirm flat and record the exit"
+          ]
+        },
+        "veto": {
+          "active": true,
+          "reasons": [
+            "Catastrophic 3800 has been breached; any HOLD candidate would lower it de facto.",
+            "D6 prohibits lowering 3800 without a named-zone exception, and no deeper buy zone is authorized.",
+            "Position quantity is unverified (EXPIRED + UNEXPLAINED)."
+          ],
+          "resolution": "Verify, then exit if held."
+        }
+      },
+      "regime": null,
+      "report_at_derivation": "derived by interpreting the filename's HHMM in America/New_York (the repo's Output Convention) — the machine block carries a date but no time field, and (asset, framework, date) collides (btc/eth × fallen_knives on 2026-07-14 and 2026-07-18), so report_file is the primary key",
+      "report_at_utc": "2026-11-19T20:30:00Z",
+      "report_date": "2026-11-19",
+      "report_file": "gold_fallen_knives_20261119_1530.md",
+      "report_local_time": "15:30",
+      "report_zone": "America/New_York",
+      "rubric": "FK/1",
+      "schema_epoch": "report_machine_2",
+      "score": {
+        "adjusted": "6",
+        "cap_applied": false,
+        "cap_value": null,
+        "discretionary": "-1",
+        "discretionary_inferred": false,
+        "inference_basis": "declared in the machine block",
+        "legs": [
+          {
+            "block_key": "sentiment",
+            "max": 5,
+            "min": 0,
+            "ordinal": 1,
+            "rubric_name": "sentiment",
+            "value": "2"
+          },
+          {
+            "block_key": "momentum",
+            "max": 4,
+            "min": 0,
+            "ordinal": 2,
+            "rubric_name": "momentum",
+            "value": "2"
+          },
+          {
+            "block_key": "valuation",
+            "max": 5,
+            "min": -2,
+            "ordinal": 3,
+            "rubric_name": "valuation",
+            "value": "1"
+          },
+          {
+            "block_key": "capitulation",
+            "max": 3,
+            "min": 0,
+            "ordinal": 4,
+            "rubric_name": "capitulation",
+            "value": "0"
+          },
+          {
+            "block_key": "holder",
+            "max": 3,
+            "min": 0,
+            "ordinal": 5,
+            "rubric_name": "holder_behavior",
+            "value": "1.5"
+          }
+        ],
+        "mechanical": "7",
+        "mechanical_inferred": false,
+        "penalty": "0",
+        "raw": "5.5",
+        "rounding": "half-up"
+      },
+      "source_schema": "report-machine/2",
+      "spot_source": "swissquote,goldapi,yahoo_gc",
+      "spot_usd": "3668.94",
+      "stops": null,
+      "tagging": {
+        "active_tags": [],
+        "channel": null,
+        "framework": "fallen_knives",
+        "instrument_class": "non_crypto_derivative",
+        "mode": "phase_registry",
+        "registry": {
+          "asset": "GOLD",
+          "channel": null,
+          "entries": [
+            {
+              "asset": "GOLD",
+              "canonical_tag": "FK-P1A-GOLD-20261119-1530",
+              "decision": "LOCKED",
+              "instrument_class": "non_crypto_derivative",
+              "phase": "1A",
+              "report_date": "2026-11-19",
+              "report_file": "gold_fallen_knives_20261119_1530.md",
+              "report_local_time": "15:30",
+              "report_version": "report-machine/2"
+            },
+            {
+              "asset": "GOLD",
+              "canonical_tag": "FK-P1B-GOLD-20261119-1530",
+              "decision": "LOCKED",
+              "instrument_class": "non_crypto_derivative",
+              "phase": "1B",
+              "report_date": "2026-11-19",
+              "report_file": "gold_fallen_knives_20261119_1530.md",
+              "report_local_time": "15:30",
+              "report_version": "report-machine/2"
+            },
+            {
+              "asset": "GOLD",
+              "canonical_tag": "FK-P2-GOLD-20261119-1530",
+              "decision": "LOCKED",
+              "instrument_class": "non_crypto_derivative",
+              "phase": "2",
+              "report_date": "2026-11-19",
+              "report_file": "gold_fallen_knives_20261119_1530.md",
+              "report_local_time": "15:30",
+              "report_version": "report-machine/2"
+            },
+            {
+              "asset": "GOLD",
+              "canonical_tag": "FK-P3-GOLD-20261119-1530",
+              "decision": "LOCKED",
+              "instrument_class": "non_crypto_derivative",
+              "phase": "3",
+              "report_date": "2026-11-19",
+              "report_file": "gold_fallen_knives_20261119_1530.md",
+              "report_local_time": "15:30",
+              "report_version": "report-machine/2"
+            }
+          ],
+          "framework": "fallen_knives",
+          "instrument_class": "non_crypto_derivative",
+          "report_date": "2026-11-19",
+          "report_file": "gold_fallen_knives_20261119_1530.md",
+          "report_local_time": "15:30",
+          "report_version": "report-machine/2",
+          "report_zone": "America/New_York",
+          "schema": "report-phase-registry/1",
+          "version": "1"
+        },
+        "report_asset": "GOLD",
+        "report_date": "2026-11-19",
+        "report_file": "gold_fallen_knives_20261119_1530.md",
+        "report_local_time": "15:30",
+        "report_version": "report-machine/2",
+        "reserved_tags": [
+          "FK-P1A-GOLD-20261119-1530",
+          "FK-P1B-GOLD-20261119-1530",
+          "FK-P2-GOLD-20261119-1530",
+          "FK-P3-GOLD-20261119-1530"
+        ],
+        "status": "REGISTERED"
+      },
+      "tagging_v2": {
+        "active_tags": [],
+        "entries": [
+          {
+            "canonical_tag": "FK-P1A-GOLD-20261119-1530",
+            "decision": "LOCKED",
+            "instrument_class": "non_crypto_derivative",
+            "phase": "1A"
+          },
+          {
+            "canonical_tag": "FK-P1B-GOLD-20261119-1530",
+            "decision": "LOCKED",
+            "instrument_class": "non_crypto_derivative",
+            "phase": "1B"
+          },
+          {
+            "canonical_tag": "FK-P2-GOLD-20261119-1530",
+            "decision": "LOCKED",
+            "instrument_class": "non_crypto_derivative",
+            "phase": "2"
+          },
+          {
+            "canonical_tag": "FK-P3-GOLD-20261119-1530",
+            "decision": "LOCKED",
+            "instrument_class": "non_crypto_derivative",
+            "phase": "3"
+          }
+        ],
+        "instrument_class": "non_crypto_derivative",
+        "reserved_tags": [
+          "FK-P1A-GOLD-20261119-1530",
+          "FK-P1B-GOLD-20261119-1530",
+          "FK-P2-GOLD-20261119-1530",
+          "FK-P3-GOLD-20261119-1530"
+        ],
+        "schema": "report-phase-registry/2",
+        "status": "REGISTERED"
+      },
+      "unlock": {
+        "highest_phase_unlocked_by_score": null,
+        "ladder": "FK",
+        "p1a": 8,
+        "p1b": 11,
+        "p2": 15,
+        "p3": 17,
+        "p3_note": "Phase 3 reads the MECHANICAL score — no analyst channel reaches it"
+      },
+      "verdict": "Stand aside on accumulation (adjusted 6/20, 0/8 gates). If PAXG is still held, exit it: the 3800 catastrophic stop fired on Nov 14/18 and may not be lowered.",
+      "view_file": "gold_fallen_knives_20261119_1530.md"
     }
   ],
   "skipped": [
