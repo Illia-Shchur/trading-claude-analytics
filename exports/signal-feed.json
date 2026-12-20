@@ -1,15 +1,15 @@
 {
   "counts": {
-    "files_in_reports_dir": 161,
-    "framework_reports": 153,
+    "files_in_reports_dir": 162,
+    "framework_reports": 154,
     "mismatched_v2_pairs": 0,
     "non_framework_files_ignored": 8,
     "orphaned_v2": 0,
-    "signals": 87,
+    "signals": 88,
     "skipped_no_machine_block": 66,
     "skipped_post_epoch_missing_block": 0,
     "skipped_unparseable": 0,
-    "v2_signals": 19,
+    "v2_signals": 20,
     "v3_signals": 0
   },
   "encoding": "decimal quantities (prices, scores, percentages, EV) are JSON strings in plain decimal notation; counts, gate numbers, booleans and enums are native",
@@ -19,7 +19,7 @@
     "machine_block": "2026-07-11",
     "report_phase_registry": "report-phase-registry/1"
   },
-  "generated_at": "2026-09-21T09:41:23Z",
+  "generated_at": "2026-12-20T13:51:26Z",
   "generated_by": "tools/export-signals.mjs",
   "ignored_files": [
     {
@@ -28486,6 +28486,564 @@
       },
       "verdict": "ETH adjusted6/20 (mechanical6, raw6.5, D1=0); gates2/8, V1. WAIT / NO NEW ADD; all four phases locked. Position-level controls remain DATA_LIMITED.",
       "view_file": "eth_fallen_knives_20260921_0541.md"
+    },
+    {
+      "asset": "BTC",
+      "canonical_file": "btc_fallen_knives_20261220_0850.json",
+      "canonical_sha256": "85bd4dcda9df7a2ca2e7612f432bccf0bf7fab3daec4c990834d56f704b07919",
+      "channel": null,
+      "channel_inference_basis": "Fallen Knives has no channel dimension",
+      "channel_inferred": false,
+      "content_sha256": "85bd4dcda9df7a2ca2e7612f432bccf0bf7fab3daec4c990834d56f704b07919",
+      "deployment": {
+        "deployed_pct": "0",
+        "dry_pct": "100",
+        "filled_detection": "deployed === true || typeof entry_price === \"number\" || typeof entry === \"number\"",
+        "filled_detection_caveat": "before the entry_price epoch (2026-07-29) no tranche in this corpus carried deployed:true or a numeric entry — 152/152 tranches across 39 reports encode `entry` as prose — so filled_tranche_count is structurally 0 on every pre-epoch signal. It is an artifact of the old schema, not an observation that nothing was filled.",
+        "filled_tranche_count": 0,
+        "throttle_released": false,
+        "tranche_count": 4,
+        "tranches": [
+          {
+            "channel": null,
+            "channel_regime": null,
+            "deployed": false,
+            "discretionary": false,
+            "entry": null,
+            "entry_price": null,
+            "filled": false,
+            "pct": "10",
+            "phase": "1A",
+            "prior_stop": null,
+            "prior_time_stop": null,
+            "stop": null,
+            "time_stop": null
+          },
+          {
+            "channel": null,
+            "channel_regime": null,
+            "deployed": false,
+            "discretionary": false,
+            "entry": null,
+            "entry_price": null,
+            "filled": false,
+            "pct": "15",
+            "phase": "1B",
+            "prior_stop": null,
+            "prior_time_stop": null,
+            "stop": null,
+            "time_stop": null
+          },
+          {
+            "channel": null,
+            "channel_regime": null,
+            "deployed": false,
+            "discretionary": false,
+            "entry": null,
+            "entry_price": null,
+            "filled": false,
+            "pct": "30",
+            "phase": "2",
+            "prior_stop": null,
+            "prior_time_stop": null,
+            "stop": null,
+            "time_stop": null
+          },
+          {
+            "channel": null,
+            "channel_regime": null,
+            "deployed": false,
+            "discretionary": false,
+            "entry": null,
+            "entry_price": null,
+            "filled": false,
+            "pct": "45",
+            "phase": "3",
+            "prior_stop": null,
+            "prior_time_stop": null,
+            "stop": null,
+            "time_stop": null
+          }
+        ]
+      },
+      "ev": {
+        "scenarios": [
+          {
+            "high": "59000",
+            "low": "51000",
+            "mid": "55000",
+            "name": "Rally",
+            "p": "24"
+          },
+          {
+            "high": "51000",
+            "low": "44000",
+            "mid": "47500",
+            "name": "Range",
+            "p": "35"
+          },
+          {
+            "high": "44000",
+            "low": "40500",
+            "mid": "42250",
+            "name": "Retest",
+            "p": "26"
+          },
+          {
+            "high": "40500",
+            "low": "32000",
+            "mid": "36250",
+            "name": "Bear",
+            "p": "15"
+          }
+        ],
+        "stated_ev_usd": "46247.5",
+        "vs_spot_pct": "-2.13"
+      },
+      "evidence": {
+        "correlation": {
+          "as_of": "2026-12-18",
+          "confidence": "HIGH",
+          "rationale": "Computed from aligned session closes. Below 0.7, so no gate surcharge.",
+          "source_ids": [
+            "binance",
+            "snapshot"
+          ],
+          "status": "AVAILABLE",
+          "unit": "Pearson, 30 daily log returns vs S&P 500",
+          "value": "0.50"
+        },
+        "cpi": {
+          "as_of": "2026-12-10",
+          "confidence": "MEDIUM",
+          "rationale": "Monthly headline -0.1%.",
+          "source_ids": [
+            "cpi",
+            "cpi2"
+          ],
+          "status": "AVAILABLE",
+          "unit": "percent YoY, November",
+          "value": "3.7 headline / 2.9 core"
+        },
+        "crypto_premise": {
+          "as_of": "2026-12-20",
+          "confidence": "MEDIUM",
+          "rationale": "US agencies said on Dec 2 that AI firms privately disclosed findings affecting some cryptography in use, with no immediate and widespread threat. They did not name secp256k1. No public attack on it has been shown and no theft traced to one was found.",
+          "source_ids": [
+            "advisory",
+            "venturebeat",
+            "drake",
+            "ruffing",
+            "consortium"
+          ],
+          "status": "AVAILABLE",
+          "unit": "qualitative",
+          "value": "UNRESOLVED"
+        },
+        "etf_flows": {
+          "as_of": "2026-12-18",
+          "confidence": "MEDIUM",
+          "rationale": "Dec 18 +$12.55M ended six straight outflow sessions (Dec 10-17). Dec 14-17 lost $914.9M; the week of Dec 7-11 took in about $571M. December to date is about -$1,706M, which is 3.25% of $52.51B in net assets. November lost a record $6.2B. The latest green streak is one session. The exact trailing-month total was not obtainable, but every session from Nov 19 to Dec 1 was an outflow, so it is larger than the December figure.",
+          "source_ids": [
+            "etf_daily",
+            "etf_dec15",
+            "etf_dec16",
+            "etf_aum",
+            "etf_week",
+            "etf_nov"
+          ],
+          "status": "AVAILABLE",
+          "unit": "USD millions, Dec 1-18",
+          "value": "-1706.3"
+        },
+        "exchange_reserves": {
+          "as_of": "2026-12-19",
+          "confidence": "LOW",
+          "rationale": "NOT CREDITED. Labelled reserves rose 2.4% from Nov 19 to Dec 6, then fell 391K BTC, mostly on Dec 9-12 and Dec 18. Binance alone is reported to have moved about 340.5K BTC to fresh addresses on Dec 6, and Upbit and Coinbase were also re-addressing. This is most likely lost labels, not withdrawals; the dates lag by days, so it is an inference.",
+          "source_ids": [
+            "coinmetrics",
+            "binance_move"
+          ],
+          "status": "AVAILABLE",
+          "unit": "percent, 30-day change in labelled exchange BTC",
+          "value": "-11.99"
+        },
+        "funding": {
+          "as_of": "2026-12-20T08:00:00Z",
+          "confidence": "HIGH",
+          "rationale": "Positive for six straight settlements. A three-interval negative run did occur on Dec 7-8 and has since reset. The fetch tool reported a longest negative run of zero, which the raw settlements contradict.",
+          "source_ids": [
+            "binance"
+          ],
+          "status": "AVAILABLE",
+          "unit": "percent per 8h, latest settlement",
+          "value": "0.0083"
+        },
+        "hash_ribbon": {
+          "as_of": "2026-12-19",
+          "confidence": "MEDIUM",
+          "rationale": "The 30-day average is below the 60-day: miner capitulation is in progress and no buy signal has printed. A separate tracker agrees on the state.",
+          "source_ids": [
+            "coinmetrics",
+            "hashribbon"
+          ],
+          "status": "AVAILABLE",
+          "unit": "EH/s, 30-day / 60-day average",
+          "value": "972.8 / 991.3"
+        },
+        "holder": {
+          "as_of": "2026-12-19",
+          "confidence": "LOW",
+          "rationale": "Neither half can be credited. Long-term-holder supply is reported down about 344K BTC in five days, and reserves are contaminated by re-addressing. Both are distorted by coins moving between an owner's own addresses.",
+          "source_ids": [
+            "lth",
+            "coinmetrics",
+            "binance_move",
+            "vaneck"
+          ],
+          "status": "AVAILABLE",
+          "unit": "leg credit",
+          "value": "0"
+        },
+        "liquidations": {
+          "as_of": "2026-12-20",
+          "confidence": "MEDIUM",
+          "rationale": "Quiet. Larger 24h prints inside the last 90 days include $3.74B (Dec 5), $2.64B (early December), about $729M (mid-December) and $385M (Dec 19), plus several undated reports of $336-503M. Today is very unlikely to be a top-decile day. The credit carried from August is retired.",
+          "source_ids": [
+            "liq_now",
+            "liq_peak",
+            "liq_dec3"
+          ],
+          "status": "AVAILABLE",
+          "unit": "USD millions, market-wide 24h",
+          "value": "131"
+        },
+        "payrolls": {
+          "as_of": "2026-12-04",
+          "confidence": "MEDIUM",
+          "rationale": "Unemployment rate 4.0%.",
+          "source_ids": [
+            "jobs"
+          ],
+          "status": "AVAILABLE",
+          "unit": "thousand, November",
+          "value": "-6"
+        },
+        "policy_rate": {
+          "as_of": "2026-12-09",
+          "confidence": "MEDIUM",
+          "rationale": "Raised 25bp, the second hike in three months.",
+          "source_ids": [
+            "fed"
+          ],
+          "status": "AVAILABLE",
+          "unit": "percent target range",
+          "value": "4.00-4.25"
+        },
+        "real_yield": {
+          "as_of": "2026-12-17",
+          "confidence": "LOW",
+          "rationale": "Secondary quote of FRED; the FRED endpoint failed.",
+          "source_ids": [
+            "realyield"
+          ],
+          "status": "AVAILABLE",
+          "unit": "percent, 10-year TIPS",
+          "value": "2.86"
+        },
+        "sentiment": {
+          "as_of": "2026-12-20",
+          "confidence": "HIGH",
+          "rationale": "Daily 10 / 12 / 13. Twenty consecutive daily prints at or below 15 (Dec 1-20).",
+          "source_ids": [
+            "sentiment",
+            "snapshot"
+          ],
+          "status": "AVAILABLE",
+          "unit": "F&G three-day average",
+          "value": "11.67"
+        },
+        "spot": {
+          "as_of": "2026-12-20T13:38:14.427Z",
+          "confidence": "HIGH",
+          "rationale": "Three-source synchronized median.",
+          "source_ids": [
+            "snapshot"
+          ],
+          "status": "AVAILABLE",
+          "unit": "USD",
+          "value": "47254"
+        },
+        "valuation": {
+          "as_of": "2026-12-19",
+          "confidence": "MEDIUM",
+          "rationale": "MVRV ratio 0.946, so price is below aggregate on-chain cost (about $49.8K, derived). Mass re-addressing marks old coins to current prices and lowers realized cap, which pushes MVRV up. That bias works against this reading, not for it.",
+          "source_ids": [
+            "coinmetrics",
+            "snapshot"
+          ],
+          "status": "AVAILABLE",
+          "unit": "reconstructed MVRV-Z",
+          "value": "-0.087"
+        },
+        "weekly_rsi": {
+          "as_of": "week starting 2026-12-07",
+          "confidence": "HIGH",
+          "rationale": "260 completed Yahoo weekly closes (Monday 00:00 UTC boundary); 27.95 with the live week included.",
+          "source_ids": [
+            "snapshot"
+          ],
+          "status": "AVAILABLE",
+          "unit": "Wilder RSI-14",
+          "value": "27.93"
+        }
+      },
+      "framework": "fallen_knives",
+      "gates": {
+        "active": 9,
+        "na": [],
+        "passed": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "passed_count": 4,
+        "passed_mask": 15
+      },
+      "position": {
+        "asset": "BTC",
+        "attribution": {
+          "active_tags": [],
+          "note": "Open deals in the ledger carry no phase tag.",
+          "status": "UNKNOWN"
+        },
+        "basis": {
+          "avg_cost": null,
+          "reason": "The ledger saw sales of coins it never saw bought, so cost is unknown.",
+          "reliable": false,
+          "total_cost": null
+        },
+        "custody": {
+          "reason": "Live balance and fill replay disagree, and no recorded transfer explains the gap.",
+          "status": "UNEXPLAINED"
+        },
+        "dry_powder": null,
+        "futures": [],
+        "pnl": {
+          "realized": null,
+          "reason": "Custody and basis defects rule out a profit figure.",
+          "status": "DATA_LIMITED",
+          "unrealized": null
+        },
+        "quantity": null,
+        "reconciliation": "Position Reconciliation: the prior report called the same Aug 15 export FRESH. Its own clock is now 127 days old and its balances date from Jul 5, so this report treats it as EXPIRED and uses a cold-start plan (0% deployed, 100% dry). That is a planning state, not a statement that the account is flat.",
+        "status": "EXPIRED"
+      },
+      "position_controls": {
+        "action": {
+          "rationale": "No holding can be confirmed, so no stop, trim or exit is sized. No level is absolutely best; a best-available control needs a reconciled position. Keep any stop you already have. No live order was changed.",
+          "status": "DATA_LIMITED",
+          "value": "NO_POSITION_CLAIM"
+        },
+        "required": true,
+        "status": "DATA_LIMITED"
+      },
+      "regime": null,
+      "report_at_derivation": "derived by interpreting the filename's HHMM in America/New_York (the repo's Output Convention) — the machine block carries a date but no time field, and (asset, framework, date) collides (btc/eth × fallen_knives on 2026-07-14 and 2026-07-18), so report_file is the primary key",
+      "report_at_utc": "2026-12-20T13:50:00Z",
+      "report_date": "2026-12-20",
+      "report_file": "btc_fallen_knives_20261220_0850.md",
+      "report_local_time": "08:50",
+      "report_zone": "America/New_York",
+      "rubric": "FK/1",
+      "schema_epoch": "report_machine_2",
+      "score": {
+        "adjusted": "13",
+        "cap_applied": false,
+        "cap_value": null,
+        "discretionary": "-1",
+        "discretionary_inferred": false,
+        "inference_basis": "declared in the machine block",
+        "legs": [
+          {
+            "block_key": "sentiment",
+            "max": 5,
+            "min": 0,
+            "ordinal": 1,
+            "rubric_name": "sentiment",
+            "value": "4"
+          },
+          {
+            "block_key": "momentum",
+            "max": 4,
+            "min": 0,
+            "ordinal": 2,
+            "rubric_name": "momentum",
+            "value": "4"
+          },
+          {
+            "block_key": "valuation",
+            "max": 5,
+            "min": -2,
+            "ordinal": 3,
+            "rubric_name": "valuation",
+            "value": "5"
+          },
+          {
+            "block_key": "capitulation",
+            "max": 3,
+            "min": 0,
+            "ordinal": 4,
+            "rubric_name": "capitulation",
+            "value": "1"
+          },
+          {
+            "block_key": "holder",
+            "max": 3,
+            "min": 0,
+            "ordinal": 5,
+            "rubric_name": "holder_behavior",
+            "value": "0"
+          }
+        ],
+        "mechanical": "14",
+        "mechanical_inferred": false,
+        "penalty": "0",
+        "raw": "13",
+        "rounding": "half-up"
+      },
+      "source_schema": "report-machine/2",
+      "spot_source": "snapshot",
+      "spot_usd": "47254",
+      "stops": null,
+      "tagging": {
+        "active_tags": [],
+        "channel": null,
+        "framework": "fallen_knives",
+        "instrument_class": "crypto",
+        "mode": "phase_registry",
+        "registry": {
+          "asset": "BTC",
+          "channel": null,
+          "entries": [
+            {
+              "asset": "BTC",
+              "canonical_tag": "FK-P1A-BTC-20261220-0850",
+              "decision": "STAND_DOWN",
+              "instrument_class": "crypto",
+              "phase": "1A",
+              "report_date": "2026-12-20",
+              "report_file": "btc_fallen_knives_20261220_0850.md",
+              "report_local_time": "08:50",
+              "report_version": "report-machine/2"
+            },
+            {
+              "asset": "BTC",
+              "canonical_tag": "FK-P1B-BTC-20261220-0850",
+              "decision": "LOCKED",
+              "instrument_class": "crypto",
+              "phase": "1B",
+              "report_date": "2026-12-20",
+              "report_file": "btc_fallen_knives_20261220_0850.md",
+              "report_local_time": "08:50",
+              "report_version": "report-machine/2"
+            },
+            {
+              "asset": "BTC",
+              "canonical_tag": "FK-P2-BTC-20261220-0850",
+              "decision": "LOCKED",
+              "instrument_class": "crypto",
+              "phase": "2",
+              "report_date": "2026-12-20",
+              "report_file": "btc_fallen_knives_20261220_0850.md",
+              "report_local_time": "08:50",
+              "report_version": "report-machine/2"
+            },
+            {
+              "asset": "BTC",
+              "canonical_tag": "FK-P3-BTC-20261220-0850",
+              "decision": "LOCKED",
+              "instrument_class": "crypto",
+              "phase": "3",
+              "report_date": "2026-12-20",
+              "report_file": "btc_fallen_knives_20261220_0850.md",
+              "report_local_time": "08:50",
+              "report_version": "report-machine/2"
+            }
+          ],
+          "framework": "fallen_knives",
+          "instrument_class": "crypto",
+          "report_date": "2026-12-20",
+          "report_file": "btc_fallen_knives_20261220_0850.md",
+          "report_local_time": "08:50",
+          "report_version": "report-machine/2",
+          "report_zone": "America/New_York",
+          "schema": "report-phase-registry/1",
+          "version": "1"
+        },
+        "report_asset": "BTC",
+        "report_date": "2026-12-20",
+        "report_file": "btc_fallen_knives_20261220_0850.md",
+        "report_local_time": "08:50",
+        "report_version": "report-machine/2",
+        "reserved_tags": [
+          "FK-P1A-BTC-20261220-0850",
+          "FK-P1B-BTC-20261220-0850",
+          "FK-P2-BTC-20261220-0850",
+          "FK-P3-BTC-20261220-0850"
+        ],
+        "status": "REGISTERED"
+      },
+      "tagging_v2": {
+        "active_tags": [],
+        "entries": [
+          {
+            "canonical_tag": "FK-P1A-BTC-20261220-0850",
+            "decision": "STAND_DOWN",
+            "instrument_class": "crypto",
+            "phase": "1A"
+          },
+          {
+            "canonical_tag": "FK-P1B-BTC-20261220-0850",
+            "decision": "LOCKED",
+            "instrument_class": "crypto",
+            "phase": "1B"
+          },
+          {
+            "canonical_tag": "FK-P2-BTC-20261220-0850",
+            "decision": "LOCKED",
+            "instrument_class": "crypto",
+            "phase": "2"
+          },
+          {
+            "canonical_tag": "FK-P3-BTC-20261220-0850",
+            "decision": "LOCKED",
+            "instrument_class": "crypto",
+            "phase": "3"
+          }
+        ],
+        "instrument_class": "crypto",
+        "reserved_tags": [
+          "FK-P1A-BTC-20261220-0850",
+          "FK-P1B-BTC-20261220-0850",
+          "FK-P2-BTC-20261220-0850",
+          "FK-P3-BTC-20261220-0850"
+        ],
+        "schema": "report-phase-registry/2",
+        "status": "REGISTERED"
+      },
+      "unlock": {
+        "highest_phase_unlocked_by_score": "p1b",
+        "ladder": "FK",
+        "p1a": 8,
+        "p1b": 11,
+        "p2": 15,
+        "p3": 17,
+        "p3_note": "Phase 3 reads the MECHANICAL score — no analyst channel reaches it"
+      },
+      "verdict": "13/20 adjusted, 4 of 9 gates. Phase 1A is unlocked on score and gates but not fillable: stop realignment is owed and the ledger is expired. Wait, prepare the 43,000-47,000 ladder, and export the ledger.",
+      "view_file": "btc_fallen_knives_20261220_0850.md"
     }
   ],
   "skipped": [
