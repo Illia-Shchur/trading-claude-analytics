@@ -19,7 +19,7 @@
     "machine_block": "2026-07-11",
     "report_phase_registry": "report-phase-registry/1"
   },
-  "generated_at": "2026-12-30T19:00:39Z",
+  "generated_at": "2026-12-30T19:16:25Z",
   "generated_by": "tools/export-signals.mjs",
   "ignored_files": [
     {
@@ -30592,7 +30592,7 @@
       "channel": null,
       "channel_inference_basis": "Fallen Knives has no channel dimension",
       "channel_inferred": false,
-      "content_sha256": "e3212461349a5c6e016441823970609312d7f2fc4f8f06a962a5e1bfcde9bfe1",
+      "content_sha256": "a8173129c60f9cb111df9cebf231b8b8c5ec85d5bdb6e61adc545e0d95a0cf07",
       "deployment": {
         "deployed_pct": "0",
         "dry_pct": "100",

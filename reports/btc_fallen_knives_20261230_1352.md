@@ -85,10 +85,50 @@ The quotes were taken within a minute of each other, so the spread is genuine di
 - **Futures led the rally.** Perpetuals drove the Christmas move and Binance spot traders sold the pullback, but Coinbase spot buyers absorbed it (same report).
 - **ETF buying paused.** Three days of inflows (+$449.4M) ended with −$12.6M on 29 December ([TokenPost](https://www.tokenpost.com/news/investing/83929)).
 - **The Fed is still hiking.** It raised to 4.00–4.25% on 9 December. Futures price roughly 83–85% odds of another hike on 27 January ([Altcoin Buzz](https://www.altcoinbuzz.io/fed-minutes-wednesday-january-rate-hike)). 
-- **Added after the 13:52 data fetch: the December minutes came out at 14:00 ET and were hawkish.** Almost all participants judged that further rate increases would likely be appropriate, and almost all saw inflation risks tilted to the upside. A couple saw some merit in a 50bp hike in December ([Federal Reserve](https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm)). BTC was near $48,335 on Binance in the first minute after release, too early to call a reaction. **This changes no score, gate or probability here;** it confirms gate 9 is dark.
+- **The December Fed minutes came out at 14:00 ET, after the 13:52 data fetch, and were hawkish.** Full analysis below.
 - **The cryptography question is still open.** The 2 December US advisory did not name Bitcoin's signature curve, secp256k1, and no public attack on it has been shown. A maintainer of Bitcoin's signature library still argues for leaving the curve quickly ([Arch](https://archlending.com/blog/nsa-cisa-cryptography-statement-bitcoin/), [summary of the maintainer's case](https://altcoingordon.com/ruffing-bitcoin-move-off-secp256k1-quickly/)).
 - **Strategy bought no Bitcoin last week.** It spent $242.6M retiring preferred stock instead, and holds 855,000 BTC ([Kalkine](https://kalkine.com/news/financial/strategy-nasdaqmstr-stock-edges-higher-today-as-crypto-stocks-rebound-after-bitcoin-buying-pause)).
 - **Miners are under stress.** Difficulty fell 5.94% on 27 December and is heading for its first annual decline ([Bitcoin Magazine](https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to)).
+
+### Fed Minutes Analysis (8–9 December meeting, released 14:00 ET)
+
+Source: [Federal Reserve](https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm), policy, inflation, labor and market sections read after the data fetch. Prices elsewhere in this report are from 13:52 ET.
+
+**The message: the hiking cycle is not finished.** Almost all participants judged that further increases would likely be appropriate. The vote for the December hike was unanimous.
+
+| What the minutes say | Lean | In the previews I read? |
+|---|---|---|
+| Almost all expect more hikes to be appropriate | Hawkish | Mostly. The December projections showed two or three more by end-2027 |
+| A couple saw some merit in 50bp in December, and a couple could back larger steps later if inflation does not improve | Hawkish | **No** |
+| Most think progress on inflation has stalled; almost all see its risks tilted upward | Hawkish | Partly |
+| Of those who commented, none called financial conditions restrictive overall | Hawkish | **No.** Little sign of concern about tighter markets |
+| Several raised their estimate of the neutral rate | Hawkish | **No.** It implies a higher end-point |
+| The Fed's own survey of market participants put the next hike in March, not January | Softer | Futures price January at about 85% |
+| A few noted that beating inflation may mean a softer labor market | Softer | Minor |
+| The Fed plans $10B of reserve purchases after four months at zero | Neutral | No. Reserve upkeep, not stimulus |
+| Cybersecurity is flagged as a risk to the financial system; Bitcoin and cryptography are not mentioned | Neutral | No. It neither settles nor worsens the secp256k1 question |
+
+**Why it matters for BTC.** The pressure comes through the dollar (106.9) and the 10-year yield (5.06%), not through anything specific to crypto. Officials do not think markets are tight enough to slow the economy, so a weak Bitcoin or a softer stock market will not by itself change their course. Only data will. Much of the message was already priced, which limits the surprise.
+
+**First reaction: almost none.** Moves from the last print before 14:00 ET:
+
+| Market | Before | After | Move | Last print (ET) |
+|---|---|---|---|---|
+| BTC (Binance) | $48,335 | $48,333 after 15 minutes | −0.01% | 14:15 |
+| S&P 500 | 7,317.5 | 7,315.6 | −0.03% | 14:16 |
+| Nasdaq Composite | 24,647 | 24,637 | −0.04% | 14:16 |
+| Dollar index | 106.94 | 106.93 | −0.01% | 14:06 |
+| 10-year yield | 5.06% | 5.06% | none | 14:00, too early to judge |
+
+BTC traded between $48,277 and $48,456 on about 20% more volume per minute than in the half hour before, with Binance spot sellers slightly ahead (−$1.8M net). That fits a message that was largely priced in. Fifteen minutes in thin holiday trading is not a verdict; the US close and Asia's open are better tests. Sources: Binance 1-minute bars; Yahoo Finance.
+
+**What it changes in this report:**
+
+- **Gate 9 (macro): stays dark, with a clearer relight path.** It needs markets to price out the January hike. That most plausibly takes a second weak payrolls print on 8 January **and** a cool CPI on 13 January. One without the other is probably not enough, given how the minutes read. The decision itself is on 27 January.
+- **Score: no change.** No leg reads Fed policy, and gate 9 already carries it, so moving D1 as well would count it twice.
+- **Probabilities: no change.** Hawkish policy is already the main trigger in the Retest row.
+- **Sunday's Phase 1A trigger: same numbers.** It still takes a weekly close below about $47,120 with F&G at or below 15 every day. A stronger dollar would make that price somewhat easier to reach, since it is only about 0.8 of an average day's range away. **A rate-driven dip into the zone would still be a valid unlock.** It would arrive five days before payrolls, so ladder across $44,000–47,500 rather than filling at the top.
+- **What would prove this read wrong:** January hike odds falling below 50% before the 27 January decision.
 
 ---
 
@@ -240,7 +280,7 @@ If all three hold, gates 1, 2 and 3 are lit and **Phase 1A unlocks mechanically 
 
 | Time (ET) | Event | Impact |
 |---|---|---|
-| **Wed 30 Dec, 14:00** | **FOMC minutes (8–9 Dec meeting) — tier-1, released** | Hawkish (§3). Watch the dollar and yields into the close; adds to Retest risk |
+| **Wed 30 Dec, 14:00** | **FOMC minutes (8–9 Dec meeting) — tier-1, released** | Hawkish text, flat first 15 minutes (§3). Watch the dollar and yields into the close |
 | Thu 31 Dec | Last ETF session of 2026 | Tax and rebalancing flows; noisy |
 | Fri 1 Jan | US markets closed | Thin crypto liquidity |
 | **Sun 3 Jan, 19:00** | **Weekly close; F&G day 7** | The Phase 1A decision point, see §6 |
@@ -577,7 +617,7 @@ Registry schema: report-phase-registry/1; version: 1; origin: btc_fallen_knives_
     "spx": 7323.91,
     "tbill_13w_pct": 4.3,
     "fed_funds_target": "4.00-4.25%",
-    "tier1_calendar_next_5_sessions": "FOMC minutes 2026-12-30 14:00 ET released after data time, hawkish, no score effect; none in Dec 31, Jan 4-7; payrolls Jan 8; CPI Jan 13; FOMC Jan 26-27",
+    "tier1_calendar_next_5_sessions": "FOMC minutes 2026-12-30 14:00 ET released after data time, hawkish text, BTC -0.01% after 15 minutes, no score effect; none in Dec 31, Jan 4-7; payrolls Jan 8; CPI Jan 13; FOMC Jan 26-27",
     "position_snapshot": "EXPIRED (137 days) - cold start, custody UNEXPLAINED"
   },
   "tagging": {
